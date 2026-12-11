@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Finder 우클릭 > 서비스 메뉴. 처리는 App/Services/ServiceProvider.swift -->
+	<key>NSServices</key>
+	<array>
+		<dict>
+			<key>NSMenuItem</key>
+			<dict>
+				<key>default</key>
+				<string>외장 디스크로 옮기기 (원래 자리엔 링크)…</string>
+			</dict>
+			<key>NSMessage</key>
+			<string>moveAndLink</string>
+			<key>NSPortName</key>
+			<string>SymlinkKeeper</string>
+			<key>NSSendFileTypes</key>
+			<array>
+				<string>public.item</string>
+			</array>
+			<!-- 빈 NSRequiredContext가 있어야 설치 직후 기본으로 켜진다 -->
+			<key>NSRequiredContext</key>
+			<dict/>
+		</dict>
+		<dict>
+			<key>NSMenuItem</key>
+			<dict>
+				<key>default</key>
+				<string>링크만 만들기 (원본은 그대로)…</string>
+			</dict>
+			<key>NSMessage</key>
+			<string>createLink</string>
+			<key>NSPortName</key>
+			<string>SymlinkKeeper</string>
+			<key>NSSendFileTypes</key>
+			<array>
+				<string>public.item</string>
+			</array>
+			<key>NSRequiredContext</key>
+			<dict/>
+		</dict>
+	</array>
+</dict>
+</plist>

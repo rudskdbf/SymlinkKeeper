@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- 로그인할 때 앱을 창 없이(메뉴 막대만) 실행. 설정의 '로그인 시 자동 실행'이 SMAppService로 등록한다. -->
+	<key>Label</key>
+	<string>com.ryan.SymlinkKeeper.agent</string>
+	<key>BundleProgram</key>
+	<string>Contents/MacOS/SymlinkKeeper</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>SymlinkKeeper</string>
+		<string>--background</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>LimitLoadToSessionType</key>
+	<string>Aqua</string>
+	<key>AssociatedBundleIdentifiers</key>
+	<array>
+		<string>com.ryan.SymlinkKeeper</string>
+	</array>
+</dict>
+</plist>
